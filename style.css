@@ -1,0 +1,134 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:"Times New Roman", serif;
+}
+
+body{
+    background:#f4f6fb;
+    color:#333;
+}
+
+header{
+    background:linear-gradient(90deg,#005bea,#00c6fb);
+    color:white;
+    text-align:center;
+    padding:25px;
+}
+
+nav{
+    background:#003f88;
+}
+
+nav ul{
+    list-style:none;
+    display:flex;
+    justify-content:center;
+}
+
+nav ul li a{
+    color:white;
+    padding:14px 20px;
+    display:block;
+    text-decoration:none;
+    font-weight:bold;
+}
+
+nav ul li a:hover{
+    background:#ffd166;
+    color:#003f88;
+}
+
+.container{
+    max-width:1100px;
+    margin:30px auto;
+    padding:20px;
+}
+
+.title{
+    text-align:center;
+    font-size:28px;
+    color:#005bea;
+    margin-bottom:25px;
+}
+
+.grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:20px;
+}
+
+.card{
+    background:white;
+    border-radius:12px;
+    box-shadow:0 4px 10px rgba(0,0,0,0.1);
+    padding:15px;
+}
+
+.card img{
+    width:100%;
+    height:200px;
+    object-fit:cover;
+    border-radius:10px;
+}
+
+.card h3{
+    margin:12px 0;
+    color:#003f88;
+}
+
+.card p{
+    text-align:justify;
+}
+
+footer{
+    background:#003f88;
+    color:white;
+    text-align:center;
+    padding:15px;
+    margin-top:40px;
+}
+.banner-img{
+    width:80%;
+    max-width:700px;
+    margin-top:20px;
+    border-radius:15px;
+    box-shadow:0 4px 10px rgba(0,0,0,0.2);
+}
+.form-dangky {
+    max-width: 500px;
+    margin: auto;
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+.form-dangky label {
+    display: block;
+    margin-top: 15px;
+    font-weight: bold;
+}
+
+.form-dangky input,
+.form-dangky select,
+.form-dangky textarea {
+    width: 100%;
+    padding: 10px;
+    margin-top: 6px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+}
+
+.form-dangky button {
+    margin-top: 20px;
+    width: 100%;
+    padding: 12px;
+    background: #0077cc;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+}
+
